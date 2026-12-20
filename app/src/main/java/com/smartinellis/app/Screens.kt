@@ -464,7 +464,8 @@ fun ContactScreen() {
             cursorColor = Lime,
             focusedTextColor = White,
             unfocusedTextColor = White,
-            containerColor = NavyDeep
+                focusedContainerColor = NavyDeep,
+                unfocusedContainerColor = NavyDeep
         )
 
         OutlinedTextField(
@@ -499,8 +500,7 @@ fun ContactScreen() {
             )
             ExposedDropdownMenu(
                 expanded = expanded,
-                onDismissRequest = { expanded = false },
-                containerColor = NavyCard
+                onDismissRequest = { expanded = false }
             ) {
                 options.forEach { option ->
                     DropdownMenuItem(
